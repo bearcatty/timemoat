@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "timemoat": {
+      "url": "https://supplyradar.bearcatty.workers.dev/mcp"
+    }
+  }
+}

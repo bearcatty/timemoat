@@ -1,0 +1,430 @@
+{
+  "schema_version": "1.0.0",
+  "brand": "TimeMoat",
+  "generated_utc": "2026-12-25T04:06:32Z",
+  "mcp_endpoint": "https://supplyradar.bearcatty.workers.dev/mcp",
+  "public_feeds": {
+    "catalog_json": "https://supplyradar.bearcatty.workers.dev/data/timemoat-catalog.json",
+    "anomalies_json": "https://supplyradar.bearcatty.workers.dev/data/anomalies.json",
+    "rss_all": "https://supplyradar.bearcatty.workers.dev/feeds/all.xml"
+  },
+  "totals": {
+    "vaults": 44,
+    "daily_vaults": 36,
+    "quarterly_pdf_vaults": 8,
+    "tracked_records": 26876,
+    "flagship_hubs": 4
+  },
+  "flagship_hubs": [
+    {
+      "name": "SupplyRadar",
+      "url": "https://supplyradar.bearcatty.workers.dev",
+      "track": "dev-ai-supply-chain",
+      "scope": "11 developer, AI, extension, and plugin supply-chain registries with SHA-256 verified daily diffs"
+    },
+    {
+      "name": "CloudMarketDB",
+      "url": "https://cloudmarketdb.com",
+      "track": "cloud-sla-infra",
+      "scope": "AWS and Azure Marketplace MACC/EDP pricing and listing history"
+    },
+    {
+      "name": "SLALedger",
+      "url": "https://slaledger-worker.bearcatty.workers.dev",
+      "track": "cloud-sla-infra",
+      "scope": "26 cloud and AI vendor Statuspage silent incident edits (title rewrites, impact downgrades, zero-duration backfills)"
+    },
+    {
+      "name": "TourPriceDB",
+      "url": "https://tourpricedb.com",
+      "track": "travel-warranty-pdfs",
+      "scope": "Longitudinal departure pricing across G Adventures, Explore Worldwide, Quark, Oceanwide, and Poseidon"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "dev-ai-supply-chain",
+      "name": "Dev & AI Supply-Chain Watch",
+      "description": "11 live developer, AI model, browser extension, and plugin registries tracked daily for deprecations, price jumps, Gatekeeper failures, gated flips, and license changes.",
+      "vault_count": 11,
+      "vaults": [
+        {
+          "slug": "ai-model-rates",
+          "title": "OpenRouter LLM Pricing & Context Rates",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 489,
+          "source_url": "https://supplyradar.bearcatty.workers.dev"
+        },
+        {
+          "slug": "atlassian-app-watch",
+          "title": "Atlassian Marketplace Top 500 Apps",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 500,
+          "source_url": "https://supplyradar.bearcatty.workers.dev"
+        },
+        {
+          "slug": "brew-cask-watch",
+          "title": "Homebrew macOS Casks & Gatekeeper Status",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 7967,
+          "source_url": "https://supplyradar.bearcatty.workers.dev"
+        },
+        {
+          "slug": "ext-watch",
+          "title": "Firefox AMO Top 1,000 Extensions",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 1000,
+          "source_url": "https://supplyradar.bearcatty.workers.dev"
+        },
+        {
+          "slug": "grafana-plugin-watch",
+          "title": "Grafana Official Plugin Catalog",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 391,
+          "source_url": "https://supplyradar.bearcatty.workers.dev"
+        },
+        {
+          "slug": "hf-model-watch",
+          "title": "HuggingFace Top 500 Models & 500 Datasets",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 1000,
+          "source_url": "https://supplyradar.bearcatty.workers.dev"
+        },
+        {
+          "slug": "mcp-registry-watch",
+          "title": "Official MCP Server Registry",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 2500,
+          "source_url": "https://supplyradar.bearcatty.workers.dev"
+        },
+        {
+          "slug": "nuget-supply-watch",
+          "title": "NuGet Top 500 Packages",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 500,
+          "source_url": "https://supplyradar.bearcatty.workers.dev"
+        },
+        {
+          "slug": "open-vsx-watch",
+          "title": "Open VSX Top 500 Extensions",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 500,
+          "source_url": "https://supplyradar.bearcatty.workers.dev"
+        },
+        {
+          "slug": "oss-license-radar",
+          "title": "GitHub Top 500 OSS Repo Licenses",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 465,
+          "source_url": "https://supplyradar.bearcatty.workers.dev"
+        },
+        {
+          "slug": "wp-plugin-watch",
+          "title": "WordPress.org Top 500 Plugins & 500 Themes",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 1000,
+          "source_url": "https://supplyradar.bearcatty.workers.dev"
+        }
+      ]
+    },
+    {
+      "id": "cloud-sla-infra",
+      "name": "Cloud Marketplace, AI SLA & Infrastructure Tariffs",
+      "description": "AWS and Azure Marketplace MACC/EDP listings (CloudMarketDB), 26 cloud/AI vendor Statuspage silent edits (SLALedger), plus telco and EV charging tariffs.",
+      "vault_count": 2,
+      "vaults": [
+        {
+          "slug": "ev-charging-tariffs",
+          "title": "EU Public EV Fast-Charging Tariffs",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 61,
+          "source_url": "https://pastorion.com"
+        },
+        {
+          "slug": "telco-rates",
+          "title": "AWS SNS & Telnyx Global SMS/Voice Rates",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 1604,
+          "source_url": "https://cloudmarketdb.com"
+        }
+      ]
+    },
+    {
+      "id": "equipment-hardware-markets",
+      "name": "Global Equipment, Storage & Hardware Markets",
+      "description": "US, Japan, and EU used heavy machinery, forklifts, tractors, LiFePO4 cells, self-storage rates, and OEM refurbished hardware.",
+      "vault_count": 19,
+      "vaults": [
+        {
+          "slug": "eu-astro-clearance",
+          "title": "EU Astronomy Optics & Mounts Clearance (EUR)",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 131,
+          "source_url": "https://pastorion.com"
+        },
+        {
+          "slug": "eu-lifepo4-cell-prices",
+          "title": "EU LiFePO4 Prismatic Cells & Packs (EUR/kWh)",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 72,
+          "source_url": "https://bmsmatch.com"
+        },
+        {
+          "slug": "eu-prosumer-espresso-demos",
+          "title": "EU Prosumer Espresso Machine Demos (EUR)",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 75,
+          "source_url": "https://pastorion.com"
+        },
+        {
+          "slug": "eu-thomann-bstock",
+          "title": "EU Pro Audio & Instruments B-Stock (EUR)",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 391,
+          "source_url": "https://pastorion.com"
+        },
+        {
+          "slug": "eu-used-excavators-loaders",
+          "title": "EU Used Excavators & Loaders (EUR)",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 122,
+          "source_url": "https://kenkidb.com"
+        },
+        {
+          "slug": "eu-used-forklifts",
+          "title": "EU Used Forklifts (EUR)",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 105,
+          "source_url": "https://forkliftlookup.com"
+        },
+        {
+          "slug": "eu-used-harvesters",
+          "title": "EU Used Combine Harvesters & Telehandlers (EUR)",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 149,
+          "source_url": "https://schlepperdb.com"
+        },
+        {
+          "slug": "eu-used-tractors",
+          "title": "EU Used Agricultural Tractors (EUR)",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 117,
+          "source_url": "https://schlepperdb.com"
+        },
+        {
+          "slug": "eu-used-woodworking",
+          "title": "EU Used Industrial Woodworking Machinery (EUR)",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 87,
+          "source_url": "https://pastorion.com"
+        },
+        {
+          "slug": "jp-used-boats",
+          "title": "Japan Used Marine Boats (JPY)",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 131,
+          "source_url": "https://pastorion.com"
+        },
+        {
+          "slug": "jp-used-excavators",
+          "title": "Japan Used Excavators & Wheel Loaders (JPY)",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 414,
+          "source_url": "https://kenkidb.com"
+        },
+        {
+          "slug": "jp-used-forklifts",
+          "title": "Japan Used Forklifts (JPY)",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 176,
+          "source_url": "https://forkliftlookup.com"
+        },
+        {
+          "slug": "jp-used-generators",
+          "title": "Japan Used Industrial Generators (JPY)",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 65,
+          "source_url": "https://kenkidb.com"
+        },
+        {
+          "slug": "jp-used-tractors",
+          "title": "Japan Used Agricultural Tractors (JPY)",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-22",
+          "record_count": 293,
+          "source_url": "https://schlepperdb.com"
+        },
+        {
+          "slug": "official-audio-refurb",
+          "title": "Official OEM Refurbished Audio (Bose, Sonos, Beyerdynamic)",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 159,
+          "source_url": "https://pastorion.com"
+        },
+        {
+          "slug": "us-logitech-official-refurb",
+          "title": "US Logitech & Logitech G Official Refurbished",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 65,
+          "source_url": "https://pastorion.com"
+        },
+        {
+          "slug": "us-self-storage-rates",
+          "title": "US Self-Storage Unit Rates (20 Cities, 200 Facilities)",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 3026,
+          "source_url": "https://pastorion.com"
+        },
+        {
+          "slug": "us-staub-factory-seconds",
+          "title": "US Staub Official Factory Seconds",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 24,
+          "source_url": "https://pastorion.com"
+        },
+        {
+          "slug": "us-used-skid-steers",
+          "title": "North America Used Skid Steers & Compact Track Loaders",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 191,
+          "source_url": "https://skidsteercharts.com"
+        }
+      ]
+    },
+    {
+      "id": "travel-warranty-pdfs",
+      "name": "Travel Timing & Official OEM Warranty / Tariff PDFs",
+      "description": "Guided tour pricing (TourPriceDB across G Adventures, Explore Worldwide, Quark, Oceanwide, and Poseidon), camper/liveaboard/chalet rates, and 8 quarterly official OEM warranty and tariff PDF vaults.",
+      "vault_count": 12,
+      "vaults": [
+        {
+          "slug": "camper-prices",
+          "title": "US Camper & RV Rental Rates (25 Hubs)",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 500,
+          "source_url": "https://tourpricedb.com"
+        },
+        {
+          "slug": "eu-boarding-school-fee-pdfs",
+          "title": "Swiss & German Boarding School Official Fee PDFs",
+          "cadence": "quarterly_pdf",
+          "latest_utc_date": "2026-12-21",
+          "record_count": 19,
+          "source_url": "https://pastorion.com"
+        },
+        {
+          "slug": "home-battery-warranty-pdfs",
+          "title": "Home Battery OEM Warranty PDFs (BYD, Fronius, Growatt, Sungrow, Victron)",
+          "cadence": "quarterly_pdf",
+          "latest_utc_date": "2026-12-21",
+          "record_count": 67,
+          "source_url": "https://bmsmatch.com"
+        },
+        {
+          "slug": "liveaboard-prices",
+          "title": "Global Dive Liveaboard Charter Rates",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 853,
+          "source_url": "https://tourpricedb.com"
+        },
+        {
+          "slug": "med-marina-tariffs",
+          "title": "Mediterranean Marina Official Berth Tariff PDFs (ES/GR/HR)",
+          "cadence": "quarterly_pdf",
+          "latest_utc_date": "2026-12-21",
+          "record_count": 429,
+          "source_url": "https://pastorion.com"
+        },
+        {
+          "slug": "minisplit-warranty-pdfs",
+          "title": "Mini-Split HVAC OEM Warranty PDFs (Daikin, Fujitsu, LG, Mitsubishi)",
+          "cadence": "quarterly_pdf",
+          "latest_utc_date": "2026-12-21",
+          "record_count": 16,
+          "source_url": "https://pastorion.com"
+        },
+        {
+          "slug": "ski-chalet-prices",
+          "title": "European Alpine Ski Chalet Rates (AT/CH/FR/IT)",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 340,
+          "source_url": "https://tourpricedb.com"
+        },
+        {
+          "slug": "solar-panel-warranties",
+          "title": "Solar Panel OEM Warranty PDFs (AXITEC, Canadian Solar, REC, Trina)",
+          "cadence": "quarterly_pdf",
+          "latest_utc_date": "2026-12-21",
+          "record_count": 17,
+          "source_url": "https://bmsmatch.com"
+        },
+        {
+          "slug": "swiss-mountain-rail-pdfs",
+          "title": "Alpine Mountain Rail Official Fare PDFs (Jungfrau, Pilatus, Glacier Express)",
+          "cadence": "quarterly_pdf",
+          "latest_utc_date": "2026-12-21",
+          "record_count": 33,
+          "source_url": "https://pastorion.com"
+        },
+        {
+          "slug": "trafalgar-tour-prices",
+          "title": "Trafalgar & Costsaver Guided Tour Rates",
+          "cadence": "daily",
+          "latest_utc_date": "2026-12-24",
+          "record_count": 473,
+          "source_url": "https://tourpricedb.com"
+        },
+        {
+          "slug": "us-timber-stumpage-pdfs",
+          "title": "US Public Timber Stumpage Report PDFs",
+          "cadence": "quarterly_pdf",
+          "latest_utc_date": "2026-12-21",
+          "record_count": 347,
+          "source_url": "https://pastorion.com"
+        },
+        {
+          "slug": "us-water-heater-warranties",
+          "title": "US Water Heater OEM Warranty PDFs (A. O. Smith, Bradford White, Navien, Rheem, Rinnai)",
+          "cadence": "quarterly_pdf",
+          "latest_utc_date": "2026-12-21",
+          "record_count": 12,
+          "source_url": "https://pastorion.com"
+        }
+      ]
+    }
+  ]
+}
